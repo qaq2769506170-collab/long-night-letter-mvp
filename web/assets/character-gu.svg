@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 960" role="img" aria-labelledby="title desc">
+  <title id="title">顾言角色立绘</title><desc id="desc">棕色微卷短发、珊瑚色夹克、佩戴录音耳机的成年男性角色。</desc>
+  <defs>
+    <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d6765d"/><stop offset="1" stop-color="#9f493e"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3d2bd"/><stop offset="1" stop-color="#d7a58f"/></linearGradient>
+    <linearGradient id="tee" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f3e9d6"/><stop offset="1" stop-color="#d0bfaa"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <ellipse cx="322" cy="909" rx="214" ry="35" fill="#071b1c" opacity=".27" filter="url(#shadow)"/>
+  <path d="M171 865c5-180 20-304 80-373 25-29 50-43 76-43 29 0 54 15 79 44 59 69 67 195 66 372z" fill="url(#jacket)"/>
+  <path d="M257 477l70 34 76-35 13 388H233z" fill="url(#tee)"/>
+  <path d="M253 481l74 30-55 79-62-59zM401 479l-74 32 57 80 65-61z" fill="#b85b4a"/>
+  <path d="M173 865c3-116 9-242 39-333 12-36 25-53 46-60l43 392zM472 865c-2-116-7-242-36-333-12-36-25-53-40-61l-43 393z" fill="#bd5e4b"/>
+  <path d="M203 624c-30 76-49 154-59 236l75 11 57-249zM439 621c31 77 52 156 64 238l-75 13-60-251z" fill="#a84c40"/>
+  <path d="M147 850c-6 24 1 43 20 48 20 5 39-12 50-38l-71-15zM502 849c7 24 0 43-19 49-20 5-39-12-51-38l70-16z" fill="url(#skin)"/>
+  <path d="M279 393h96v92c-7 31-79 34-96 0z" fill="url(#skin)"/>
+  <path d="M224 218c8-87 59-141 111-141 70 0 113 61 110 154l-18 137c-5 39-56 93-102 94-48 0-98-56-104-98z" fill="url(#skin)"/>
+  <g fill="#55382f">
+    <path d="M215 226c-1-105 58-172 127-172 76 0 124 65 111 176-17-31-31-46-54-68-40 38-97 57-175 60l-1 49c-9-12-11-29-8-45z"/>
+    <path d="M232 178c9-70 57-123 112-124-40 21-55 53-56 98-20 12-38 22-56 26z" fill="#68483b"/>
+    <path d="M366 72c48 16 78 54 86 110-27-11-52-30-75-58-30 31-67 50-112 58 29-23 44-46 50-76z" fill="#4a302a"/>
+    <circle cx="245" cy="106" r="35"/><circle cx="291" cy="72" r="31"/><circle cx="350" cy="63" r="35"/><circle cx="407" cy="91" r="35"/>
+  </g>
+  <path d="M237 279c-25-14-34 5-26 37 5 21 18 34 34 30zM427 279c24-14 33 5 25 37-5 21-18 34-33 30z" fill="#d9aa95"/>
+  <path d="M268 282c21-12 42-10 61 2" fill="none" stroke="#765247" stroke-width="5" stroke-linecap="round"/>
+  <path d="M354 284c18-11 38-9 56 3" fill="none" stroke="#765247" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="298" cy="301" rx="10" ry="7" fill="#3d4b42"/><ellipse cx="382" cy="302" rx="10" ry="7" fill="#3d4b42"/>
+  <circle cx="301" cy="299" r="2.5" fill="#fff"/><circle cx="385" cy="300" r="2.5" fill="#fff"/>
+  <path d="M343 305c-2 20-4 34-10 45 7 7 16 8 25 3" fill="none" stroke="#b98776" stroke-width="4" stroke-linecap="round"/>
+  <path d="M299 378c23 17 53 17 78-2" fill="none" stroke="#9b5a55" stroke-width="5" stroke-linecap="round"/>
+  <path d="M292 399c30 23 67 23 98-5-12 39-34 61-65 62-20 0-33-18-33-57z" fill="#c99987" opacity=".24"/>
+  <g>
+    <path d="M234 231c-8 54-7 91 2 122M438 224c10 50 10 88 2 122" fill="none" stroke="#172c2f" stroke-width="10"/>
+    <rect x="218" y="276" width="29" height="65" rx="13" fill="#264348"/><rect x="426" y="276" width="29" height="65" rx="13" fill="#264348"/>
+    <path d="M226 280c-2-116 218-119 221-2" fill="none" stroke="#d3aa58" stroke-width="7"/>
+  </g>
+  <path d="M404 506l32 18-17 27-30-20z" fill="#d3aa58"/><circle cx="419" cy="529" r="7" fill="#f2d68f"/>
+  <path d="M204 870h242" stroke="#f0b08e" stroke-opacity=".5" stroke-width="3"/>
+</svg>

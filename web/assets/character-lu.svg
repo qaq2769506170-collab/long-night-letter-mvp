@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 960" role="img" aria-labelledby="title desc">
+  <title id="title">陆沉舟角色立绘</title><desc id="desc">黑发、深绿色长外套、神情克制的成年男性角色。</desc>
+  <defs>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#254f50"/><stop offset="1" stop-color="#112f33"/></linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d7c4"/><stop offset="1" stop-color="#d8ad9a"/></linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f2eee3"/><stop offset="1" stop-color="#c9c5bc"/></linearGradient>
+    <filter id="shadow"><feGaussianBlur stdDeviation="13"/></filter>
+  </defs>
+  <ellipse cx="322" cy="909" rx="214" ry="35" fill="#061b1c" opacity=".28" filter="url(#shadow)"/>
+  <path d="M173 862c9-185 25-316 83-378 23-25 43-37 68-37 27 0 52 14 75 40 55 63 71 193 75 375z" fill="url(#coat)"/>
+  <path d="M255 472l69 43 75-42 34 121-109 269-107-266z" fill="url(#shirt)"/>
+  <path d="M315 514h18l20 302-29 48-28-48z" fill="#9b5b4e"/>
+  <path d="M252 482l72 33-44 92-68-56zM401 481l-77 34 46 93 70-59z" fill="#173c3f"/>
+  <path d="M178 865c3-108 9-238 37-313 12-32 24-51 42-66l42 378zM474 865c-3-108-9-238-36-313-13-33-25-52-42-67l-43 379z" fill="#183b3f"/>
+  <path d="M215 618c-34 74-58 151-70 240l75 13 57-250zM435 616c32 73 56 151 69 241l-74 14-58-249z" fill="#21494a"/>
+  <path d="M148 851c-7 23-1 42 18 47 20 6 39-11 51-37l-70-15zM503 850c7 23 1 42-18 48-20 5-39-11-51-37l70-15z" fill="url(#skin)"/>
+  <path d="M279 390h91v92c-6 31-78 33-91 0z" fill="url(#skin)"/>
+  <path d="M226 221c8-89 56-143 106-143 71 0 116 63 112 157l-18 135c-5 37-56 92-101 93-47 0-96-55-102-98z" fill="url(#skin)"/>
+  <path d="M218 235c-4-107 53-177 121-177 73 0 124 61 117 166-23-18-43-35-57-60-38 35-96 60-171 64l-3 44c-8-9-10-22-7-37z" fill="#172427"/>
+  <path d="M237 223c2-82 49-141 111-147-32 18-50 48-54 93-24 21-43 36-57 54z" fill="#243537"/>
+  <path d="M390 162c16 34 36 54 65 72l-3-61-31-62z" fill="#0f1c1f"/>
+  <path d="M239 281c-25-14-34 5-26 37 5 21 18 34 34 30zM427 281c24-14 33 5 25 37-5 21-18 34-33 30z" fill="#ddb5a2"/>
+  <path d="M269 284c21-12 42-11 61 1" fill="none" stroke="#6e514b" stroke-width="5" stroke-linecap="round"/>
+  <path d="M353 285c18-11 38-10 56 2" fill="none" stroke="#6e514b" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="299" cy="302" rx="10" ry="7" fill="#263637"/><ellipse cx="382" cy="303" rx="10" ry="7" fill="#263637"/>
+  <circle cx="302" cy="300" r="2.5" fill="#fff"/><circle cx="385" cy="301" r="2.5" fill="#fff"/>
+  <path d="M343 307c-2 20-5 34-11 45 7 7 16 8 26 3" fill="none" stroke="#ba8e7e" stroke-width="4" stroke-linecap="round"/>
+  <path d="M303 383c21 11 46 11 69-1" fill="none" stroke="#935b58" stroke-width="5" stroke-linecap="round"/>
+  <path d="M282 405c34 21 74 18 103-4-11 36-32 55-60 56-20 0-34-15-43-52z" fill="#c69988" opacity=".25"/>
+  <path d="M247 500l31 28-20 22-28-27z" fill="#d3aa58"/><circle cx="250" cy="521" r="8" fill="#f1d58c"/>
+  <path d="M206 870h239" stroke="#d3aa58" stroke-opacity=".45" stroke-width="3"/>
+</svg>

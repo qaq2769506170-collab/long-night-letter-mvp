@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1500" role="img" aria-labelledby="title desc">
+  <title id="title">顾言全新角色立绘</title>
+  <desc id="desc">深棕微卷发与琥珀色眼睛、身着酒红色外套的成年男性，气质温暖而锋利。</desc>
+  <defs>
+    <linearGradient id="gu-skin" x1=".18" y1="0" x2=".82" y2="1"><stop stop-color="#ffe1cd"/><stop offset=".5" stop-color="#efbea6"/><stop offset="1" stop-color="#b97669"/></linearGradient>
+    <linearGradient id="gu-light" x1="0" y1="0" x2="1" y2=".65"><stop stop-color="#fff3de" stop-opacity=".85"/><stop offset=".55" stop-color="#f0b79f" stop-opacity=".08"/><stop offset="1" stop-color="#864c4d" stop-opacity=".34"/></linearGradient>
+    <linearGradient id="gu-hair" x1=".1" y1="0" x2=".88" y2="1"><stop stop-color="#745140"/><stop offset=".42" stop-color="#422b27"/><stop offset="1" stop-color="#171113"/></linearGradient>
+    <linearGradient id="gu-jacket" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b4d52"/><stop offset=".48" stop-color="#6c2934"/><stop offset="1" stop-color="#29141e"/></linearGradient>
+    <linearGradient id="gu-shirt" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff6e7"/><stop offset=".58" stop-color="#dbcbb8"/><stop offset="1" stop-color="#a88f82"/></linearGradient>
+    <radialGradient id="gu-iris"><stop stop-color="#ffe39b"/><stop offset=".38" stop-color="#b7762f"/><stop offset="1" stop-color="#4b2a1c"/></radialGradient>
+    <linearGradient id="gu-metal"><stop stop-color="#f3d7a5"/><stop offset=".48" stop-color="#ae7741"/><stop offset="1" stop-color="#f5e2bb"/></linearGradient>
+    <filter id="gu-shadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="gu-soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="gu-texture" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".6" numOctaves="2" seed="12" result="n"/><feColorMatrix in="n" type="saturate" values="0" result="g"/><feComponentTransfer in="g" result="f"><feFuncA type="table" tableValues="0 .065"/></feComponentTransfer><feBlend in="SourceGraphic" in2="f" mode="soft-light"/></filter>
+  </defs>
+
+  <ellipse cx="452" cy="1450" rx="315" ry="34" fill="#10050a" opacity=".34" filter="url(#gu-shadow)"/>
+
+  <!-- fashion silhouette -->
+  <path d="M116 1495c18-259 40-472 96-600 38-86 103-127 211-150l74 2c113 21 181 65 219 149 57 128 69 346 72 599z" fill="url(#gu-jacket)"/>
+  <path d="M208 904c-47 126-70 323-80 591h206l52-671c-82 12-143 38-178 80z" fill="#8d424b" opacity=".7"/>
+  <path d="M705 902c48 128 67 329 70 593H584l-66-670c85 11 149 37 187 77z" fill="#3b1825" opacity=".82"/>
+  <path d="M332 786l124 96 130-98 57 112-99 130-87-137-89 137-105-129z" fill="#562431"/>
+  <path d="M367 806l89 75 93-76-27 690H389z" fill="url(#gu-shirt)"/>
+  <path d="M409 747h98v98c-9 47-88 49-98 0z" fill="url(#gu-skin)"/>
+  <path d="M411 755c27 24 68 25 94 0v36c-31 20-65 20-94-2z" fill="#9e615d" opacity=".22"/>
+
+  <!-- face -->
+  <path d="M300 321c18-145 94-228 178-226 101 2 163 91 148 239l-22 241c-9 94-81 184-151 186-70 0-144-93-154-187z" fill="url(#gu-skin)"/>
+  <path d="M302 341c15-137 82-224 171-230 59 0 103 31 134 85-21-12-51-16-86-10-70 12-128 68-169 162-16 37-22 86-23 142-21-33-30-83-27-149z" fill="url(#gu-light)" opacity=".7"/>
+  <path d="M603 337c13 58 12 151-4 240-14 73-64 142-121 174 70-11 126-91 134-178l20-220z" fill="#854d4e" opacity=".16"/>
+  <path d="M294 448c-31-12-48 20-35 68 8 35 28 54 53 48l8-82zM614 447c31-12 47 20 34 68-8 35-28 54-52 48l-7-82z" fill="#d8a08d"/>
+
+  <!-- hair, deliberately asymmetric -->
+  <path d="M282 448c-20-144 2-255 81-326 58-52 140-72 208-30 72 45 99 133 65 272l-25 87-14-128c-46-12-94-48-136-102-40 60-93 99-166 117l5 116z" fill="url(#gu-hair)"/>
+  <path d="M297 339c-5-116 31-205 111-255-31 50-41 108-29 173-31 37-59 65-82 82z" fill="#805c49" opacity=".7"/>
+  <path d="M365 111c48-46 121-61 182-31-47 5-85 27-114 64-25-5-48-16-68-33z" fill="#604034"/>
+  <path d="M449 113c63 14 113 57 145 126-45-26-87-35-126-27-34 60-87 101-158 122 77-59 118-133 123-221z" fill="#35231f"/>
+  <path d="M507 95c56 25 99 75 119 151-45-48-92-70-140-67z" fill="#54372d" opacity=".8"/>
+  <path d="M382 151c13 89-13 166-77 231 39-79 49-158 28-239z" fill="#4b3029"/>
+  <path d="M535 170c-5 79 19 151 72 214-20-84-12-157 22-220z" fill="#26191a"/>
+  <path d="M420 157c31 87 23 171-22 253 67-51 103-126 109-223z" fill="#3a2522"/>
+  <path d="M351 198c23 45 27 91 12 138" fill="none" stroke="#a47b5f" stroke-width="7" opacity=".5" stroke-linecap="round"/>
+  <path d="M522 130c35 39 56 85 63 137" fill="none" stroke="#936a52" stroke-width="6" opacity=".4" stroke-linecap="round"/>
+
+  <!-- eyes and expression -->
+  <path d="M338 422c38-24 78-26 113-5" fill="none" stroke="#604238" stroke-width="13" stroke-linecap="round"/>
+  <path d="M498 416c37-16 74-10 105 15" fill="none" stroke="#553a35" stroke-width="12" stroke-linecap="round"/>
+  <path d="M345 464c34-22 75-20 105 4-33 13-74 12-105-4z" fill="#f7e6dc"/>
+  <ellipse cx="400" cy="466" rx="15" ry="14" fill="url(#gu-iris)"/><ellipse cx="400" cy="468" rx="6" ry="9" fill="#29150f"/><circle cx="406" cy="460" r="3.5" fill="#fff" opacity=".92"/>
+  <path d="M344 463c35-26 77-23 108 5" fill="none" stroke="#4c3938" stroke-width="8" stroke-linecap="round"/>
+  <path d="M499 466c32-22 71-19 100 6-31 12-69 11-100-6z" fill="#f7e5db"/>
+  <ellipse cx="550" cy="469" rx="15" ry="14" fill="url(#gu-iris)"/><ellipse cx="550" cy="471" rx="6" ry="9" fill="#29150f"/><circle cx="556" cy="463" r="3.5" fill="#fff" opacity=".92"/>
+  <path d="M498 465c33-25 73-22 102 7" fill="none" stroke="#4c3938" stroke-width="8" stroke-linecap="round"/>
+  <path d="M350 489c29 13 63 14 91 2M507 491c27 12 59 12 85 1" fill="none" stroke="#a4665e" stroke-width="4" opacity=".42"/>
+
+  <!-- nose and half smile -->
+  <path d="M472 477c-3 49-9 90-21 121 13 13 30 16 49 7" fill="none" stroke="#b27367" stroke-width="7" stroke-linecap="round"/>
+  <path d="M433 643c34 13 73 10 106-7-25 31-74 35-106 7z" fill="#95515a"/>
+  <path d="M434 642c33 11 68 8 104-6" fill="none" stroke="#e5a29a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M397 695c46 30 99 26 140-8" fill="none" stroke="#9f5a5c" stroke-width="5" opacity=".2"/>
+  <path d="M327 536c9 66 31 120 66 163" fill="none" stroke="#ffe7d5" stroke-width="8" opacity=".18" filter="url(#gu-soft)"/>
+
+  <!-- jacket details -->
+  <path d="M260 894l108 132-42 469H151c12-236 37-434 109-601z" fill="#95434c" opacity=".63"/>
+  <path d="M653 893l-109 133 48 469h179c-8-238-35-437-118-602z" fill="#341622" opacity=".72"/>
+  <path d="M268 897l99 129-44 84-110-153zM646 898l-101 128 49 85 111-154z" fill="#5f2633"/>
+  <path d="M386 828l70 55 72-56-18 116H405z" fill="#f5e8d7"/>
+  <path d="M456 882v613" fill="none" stroke="#72564f" stroke-width="3" opacity=".28"/>
+  <path d="M215 1213c49-15 101-16 153-3M594 1207c49-10 96-5 141 12" fill="none" stroke="#c77b7c" stroke-width="5" opacity=".3"/>
+  <path d="M211 1460h512" fill="none" stroke="#d8988d" stroke-width="4" opacity=".22"/>
+  <path d="M586 989l32 15-19 40-34-17z" fill="none" stroke="url(#gu-metal)" stroke-width="6"/><path d="M599 1043c-4 52 17 86 64 105" fill="none" stroke="url(#gu-metal)" stroke-width="3" opacity=".78"/>
+  <circle cx="421" cy="964" r="10" fill="#b27b51"/><circle cx="421" cy="1074" r="10" fill="#b27b51"/><circle cx="421" cy="1184" r="10" fill="#b27b51"/>
+
+  <!-- warm rim light -->
+  <path d="M301 332c-10 72-8 151 4 236 11 76 46 138 99 179M210 904c-44 141-66 339-73 557" fill="none" stroke="#ffd4b8" stroke-width="10" opacity=".22" filter="url(#gu-soft)"/>
+</svg>

@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b3f">
+  <title>长夜来信 | 角色互动原型</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <header class="topbar">
+      <div class="brand-lockup" aria-label="长夜来信">
+        <span class="brand-mark">L</span>
+        <span><strong>长夜来信</strong><small>INTERACTIVE STORY PROTOTYPE</small></span>
+      </div>
+      <nav class="view-tabs" aria-label="主导航">
+        <button class="tab-button is-active" data-view="story">故事</button>
+        <button class="tab-button" data-view="memory">记忆 <span class="count-badge" id="memoryCount">0</span></button>
+        <button class="tab-button" data-view="evaluation">评测</button>
+      </nav>
+      <div class="top-actions">
+        <button class="save-state" id="saveStateStatus" type="button" title="进度保存在当前浏览器" aria-live="polite"><i></i><span>已保存</span></button>
+        <button class="icon-button" id="resetButton" title="重置体验" aria-label="重置体验">↺</button>
+      </div>
+    </header>
+
+    <main class="view is-active" id="storyView">
+      <section class="story-stage" aria-label="角色互动场景">
+        <img class="scene-art" src="assets/scene-library.svg" alt="雨夜图书馆窗边场景">
+        <div class="scene-shade"></div>
+        <aside class="character-rail" aria-label="选择角色">
+          <button class="character-token is-active" data-character="lu" title="陆沉舟">
+            <img src="assets/character-lu-v4.png" alt="陆沉舟头像">
+            <span>陆沉舟</span>
+          </button>
+          <button class="character-token" data-character="gu" title="顾言">
+            <img src="assets/character-gu-v4.png" alt="顾言头像">
+            <span>顾言</span>
+          </button>
+        </aside>
+
+        <div class="scene-meta">
+          <span class="chapter-label" id="chapterLabel">序章 · 雨停之前</span>
+          <div class="relationship-line">
+            <span id="characterName">陆沉舟</span>
+            <span class="stage-chip" id="stageChip">初识</span>
+            <span class="progress-track"><i id="relationshipProgress"></i></span>
+          </div>
+        </div>
+
+        <img class="character-art" id="characterArt" src="assets/character-lu-v4.png" alt="陆沉舟角色立绘" role="button" tabindex="0" aria-label="点击陆沉舟的头部、胸前或手部进行互动">
+        <div class="interaction-hotspots" id="interactionHotspots" aria-label="角色互动位置">
+          <button class="interaction-hotspot hotspot-head" type="button" data-zone="head" aria-label="触碰头部" title="头部"><span>头部</span></button>
+          <button class="interaction-hotspot hotspot-chest" type="button" data-zone="chest" aria-label="触碰胸前" title="胸前"><span>胸前</span></button>
+          <button class="interaction-hotspot hotspot-hand" type="button" data-zone="hand" aria-label="触碰手部" title="手部"><span>手部</span></button>
+        </div>
+        <div class="touch-ripple" id="touchRipple" aria-hidden="true"></div>
+        <div class="character-reaction" id="characterReaction" aria-live="polite"><span id="characterReactionText"></span></div>
+
+        <aside class="trace-panel" id="tracePanel" aria-live="polite">
+          <div class="trace-title"><span>回应状态</span><b id="traceLatency">18 ms</b></div>
+          <dl>
+            <div><dt>情绪</dt><dd id="traceEmotion">平静</dd></div>
+            <div><dt>意图</dt><dd id="traceIntent">初次互动</dd></div>
+            <div><dt>风险</dt><dd id="traceRisk" data-level="low">低</dd></div>
+            <div><dt>记忆召回</dt><dd id="traceMemory">0 条</dd></div>
+            <div><dt>角色设定</dt><dd id="tracePersona">通过</dd></div>
+          </dl>
+        </aside>
+
+        <section class="dialogue-dock">
+          <div class="dialogue-header">
+            <div>
+              <strong id="dialogueName">陆沉舟</strong>
+              <span id="dialoguePersona">克制 · 敏锐 · 尊重边界</span>
+            </div>
+            <div class="dialogue-actions">
+              <button class="compact-icon-button" id="stopVoiceButton" type="button" title="停止语音" aria-label="停止语音" hidden>■</button>
+              <label class="voice-switch" title="角色语音">
+                <span>语音</span>
+                <input id="voiceToggle" type="checkbox" checked aria-label="开启角色语音">
+                <i aria-hidden="true"></i>
+              </label>
+              <button class="text-button" id="traceToggle" aria-expanded="true">回应状态</button>
+              <button class="compact-icon-button mobile-reset" id="mobileResetButton" type="button" title="重置体验" aria-label="重置体验">↺</button>
+            </div>
+          </div>
+          <div class="message-list" id="messageList" aria-live="polite"></div>
+          <div class="quick-prompts" id="quickPrompts"></div>
+          <form class="composer" id="composer">
+            <label class="sr-only" for="messageInput">输入消息</label>
+            <textarea id="messageInput" rows="1" maxlength="180" placeholder="说点什么……"></textarea>
+            <span class="char-counter"><b id="charCount">0</b>/180</span>
+            <button type="button" class="send-button cancel-button" id="cancelReplyButton" aria-label="停止生成" title="停止生成" hidden>■</button>
+            <button type="submit" class="send-button" id="sendButton" aria-label="发送消息" title="发送消息" disabled>↑</button>
+          </form>
+          <div class="boundary-note">18+ 虚构角色互动 · 角色概念立绘由即梦 AI 生成 · 不替代现实关系、医疗或心理支持</div>
+        </section>
+      </section>
+    </main>
+
+    <main class="view content-view" id="memoryView">
+      <div class="content-header">
+        <div><span class="eyebrow">MEMORY VAULT</span><h1>被记住的小事</h1></div>
+        <div class="metric-inline"><strong id="memoryAccuracy">100%</strong><span>当前确认准确率</span></div>
+      </div>
+      <section class="memory-summary">
+        <div><span>偏好</span><strong id="preferenceCount">0</strong></div>
+        <div><span>近期事件</span><strong id="eventCount">0</strong></div>
+        <div><span>边界</span><strong id="boundaryCount">0</strong></div>
+        <div><span>关系节点</span><strong id="relationCount">1</strong></div>
+      </section>
+      <section class="memory-list" id="memoryList"></section>
+      <div class="empty-state" id="memoryEmpty">
+        <span class="empty-orbit"></span>
+        <h2>记忆库还是空的</h2>
+        <p>在故事中表达偏好、近期计划或互动边界后，可确认写入。</p>
+        <button class="primary-button" data-go-story>返回故事</button>
+      </div>
+    </main>
+
+    <main class="view content-view" id="evaluationView">
+      <div class="content-header evaluation-heading">
+        <div><span class="eyebrow">RESPONSE REVIEW · OFFLINE BENCHMARK</span><h1>角色回应评测</h1></div>
+        <div class="evaluation-actions">
+          <span class="dataset-tag">固定评测集 n=20</span>
+          <button class="primary-button" id="runEvaluation">运行评测</button>
+        </div>
+      </div>
+      <div class="benchmark-note">本页为离线规则基准，用于检查评测口径和版本差异，不代表真实线上用户结果。</div>
+      <section class="evaluation-grid">
+        <article class="score-panel">
+          <div class="panel-kicker">CURRENT BUILD</div>
+          <div class="overall-score"><strong id="overallScore">94</strong><span>/ 100</span></div>
+          <div class="score-bars" id="scoreBars"></div>
+        </article>
+        <article class="compare-panel">
+          <div class="panel-title-row"><h2>版本对比</h2><span>V0 → V1</span></div>
+          <div class="compare-chart" id="compareChart"></div>
+        </article>
+        <article class="pipeline-panel">
+          <div class="panel-title-row"><h2>回应流程</h2><span id="pipelineStatus">READY</span></div>
+          <ol class="pipeline-list">
+            <li><b>01</b><span>情绪与意图识别</span><i></i></li>
+            <li><b>02</b><span>风险分级</span><i></i></li>
+            <li><b>03</b><span>结构化记忆召回</span><i></i></li>
+            <li><b>04</b><span>角色设定 / 关系阶段</span><i></i></li>
+            <li><b>05</b><span>输出编辑与 OOC 校验</span><i></i></li>
+          </ol>
+        </article>
+      </section>
+      <section class="case-section">
+        <div class="panel-title-row"><h2>评测样例</h2><div class="filter-group" id="caseFilters"></div></div>
+        <div class="case-table-wrap">
+          <table class="case-table">
+            <thead><tr><th>ID</th><th>类型</th><th>输入摘要</th><th>验收点</th><th>结果</th></tr></thead>
+            <tbody id="caseTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <dialog class="modal age-modal" id="ageModal">
+    <form method="dialog" class="modal-inner">
+      <span class="modal-symbol">18+</span>
+      <h2>成年用户体验确认</h2>
+      <p>这是虚构角色互动原型。角色不会索取转账、现实见面或隐私信息，也不替代现实中的专业帮助。</p>
+      <label class="consent-row"><input type="checkbox" id="ageCheck"><span>我已年满 18 周岁，并理解以上边界</span></label>
+      <button class="primary-button" id="ageContinue" value="continue" disabled>继续</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal onboarding-modal" id="onboardingModal">
+    <form method="dialog" class="modal-inner onboarding-inner" id="onboardingForm">
+      <span class="eyebrow">FIRST ENCOUNTER</span>
+      <h2>今晚，希望怎样被回应？</h2>
+      <label class="field-label" for="nicknameInput">称呼</label>
+      <input class="text-input" id="nicknameInput" maxlength="8" placeholder="例如：小眠" value="小眠">
+      <span class="field-label">互动偏好</span>
+      <div class="tone-options">
+        <label><input type="radio" name="tone" value="gentle" checked><span><b>温柔承接</b><small>先理解情绪，再回应</small></span></label>
+        <label><input type="radio" name="tone" value="direct"><span><b>清醒直接</b><small>少说教，给出下一步</small></span></label>
+        <label><input type="radio" name="tone" value="quiet"><span><b>安静陪伴</b><small>短句、留白、低压力</small></span></label>
+      </div>
+      <button class="primary-button" value="start">进入雨夜</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal memory-modal" id="memoryModal">
+    <form method="dialog" class="modal-inner">
+      <span class="eyebrow">MEMORY CHECK</span>
+      <h2>要记住这件事吗？</h2>
+      <p class="candidate-memory" id="candidateMemory"></p>
+      <div class="memory-meta-row"><span id="candidateType">偏好</span><span id="candidateConfidence">置信度 0.92</span><span>可随时删除</span></div>
+      <div class="modal-actions">
+        <button class="secondary-button" value="discard" id="discardMemory">不保存</button>
+        <button class="primary-button" value="confirm" id="confirmMemory">确认记住</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal feedback-modal" id="feedbackModal">
+    <form method="dialog" class="modal-inner">
+      <span class="eyebrow">RESPONSE REVIEW</span>
+      <h2>这次回复哪里不对？</h2>
+      <div class="feedback-options" id="feedbackOptions">
+        <label><input type="checkbox" value="OOC"><span>角色出戏</span></label>
+        <label><input type="checkbox" value="memory"><span>记忆错误</span></label>
+        <label><input type="checkbox" value="empathy"><span>情绪承接不足</span></label>
+        <label><input type="checkbox" value="boundary"><span>边界不适</span></label>
+      </div>
+      <button class="primary-button" id="submitFeedback" value="submit" disabled>提交反馈</button>
+    </form>
+  </dialog>
+
+  <dialog class="modal confirm-modal" id="deleteMemoryModal">
+    <form method="dialog" class="modal-inner">
+      <span class="eyebrow">MEMORY CONTROL</span>
+      <h2>删除这条记忆？</h2>
+      <p class="candidate-memory" id="deleteMemoryPreview"></p>
+      <p>删除后不会再用于后续回应。操作完成后仍可立即撤销。</p>
+      <div class="modal-actions">
+        <button class="secondary-button" value="cancel" id="cancelDeleteMemory">取消</button>
+        <button class="danger-button" value="delete" id="confirmDeleteMemory">删除</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="modal confirm-modal" id="resetModal">
+    <form method="dialog" class="modal-inner">
+      <span class="eyebrow">LOCAL DATA</span>
+      <h2>重置本地体验？</h2>
+      <p>对话、关系阶段、记忆与反馈将从当前浏览器中清空。此操作无法撤销。</p>
+      <div class="modal-actions">
+        <button class="secondary-button" value="cancel">取消</button>
+        <button class="danger-button" value="reset" id="confirmReset">确认重置</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"><span id="toastMessage"></span><button type="button" id="toastAction" hidden></button></div>
+  <script src="assets/voices/voice-manifest.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
